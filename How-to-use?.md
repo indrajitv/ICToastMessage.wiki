@@ -7,3 +7,7 @@ In demo project you can find it under source (source/ICToastMessage.swift) folde
 **Usage:**
 
 First perquisite or recommendation is that parent on which you are presenting the toast should have frame equal to the screen, Otherwise hidden toast may appear on screen. To solve it you can adjust the `initialInvisibleYOffset` property.
+
+<img width="1107" alt="Screenshot 2023-07-14 at 6 31 15 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/afc680cf-1c38-4b05-9e66-d7528221a2e3">
+
+Pass the [Binding](https://developer.apple.com/documentation/swiftui/binding) variable with default value false and make it true whenever you wish to show toast! 
