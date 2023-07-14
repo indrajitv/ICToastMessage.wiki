@@ -14,3 +14,11 @@ Pass the [Binding](https://developer.apple.com/documentation/swiftui/binding) va
 
 ![First](https://github.com/indrajitv/ICToastMessage/assets/11582829/b92f7e29-c774-4172-8584-eec1eaecde9d)
 
+
+You can change the direction from which toast is being presented to the screen:
+It supports 6 direction, You can pass you configuration as a parameter.
+_Default on is bottom - center._
+<img width="1041" alt="Screenshot 2023-07-14 at 7 14 07 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/c80bbbaa-97bb-48da-bd30-f2de2d028355">
+
+
+
