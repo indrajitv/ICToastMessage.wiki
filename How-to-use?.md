@@ -59,7 +59,7 @@ There can be multiple buttons & you can set image as a button.
 <br><br><br>
 You can configure the toast by changing the given parameters in config.
 
- var body: some View {
+` var body: some View {
         VStack {
             Button("Show") {
                 self.show = true
@@ -83,4 +83,4 @@ You can configure the toast by changing the given parameters in config.
                                        cornerRadius: 6,
                                        initialInvisibleYOffset: 500,
                                        visibleYOffset: 30))
-    }
+    }`
