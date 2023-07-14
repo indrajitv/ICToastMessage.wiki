@@ -20,6 +20,7 @@ Pass the [Binding](https://developer.apple.com/documentation/swiftui/binding) va
 
 You can change the direction from which toast is being presented to the screen:<br>
 It supports 6 direction, You can pass you configuration as a parameter.
+<br>
 _Default on is bottom - center._
 <br>
 <br>
