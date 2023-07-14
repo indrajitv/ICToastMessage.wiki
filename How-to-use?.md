@@ -35,3 +35,7 @@ Change presenting animation with config parameter.
 <br>
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 18 34 29](https://github.com/indrajitv/ICToastMessage/assets/11582829/c374a8fc-6682-44cd-89d2-d079a6c116ab)
 <br><br>
+<img width="1025" alt="Screenshot 2023-07-14 at 7 22 06 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/1c3dab33-9ada-4d9d-9fac-ccdb947402db">
+<br><br>
+![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 19 23 17](https://github.com/indrajitv/ICToastMessage/assets/11582829/7a4d864b-09c1-49be-a51e-d22dedf18fd6)
+
