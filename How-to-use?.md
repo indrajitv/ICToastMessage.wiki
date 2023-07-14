@@ -11,3 +11,6 @@ First perquisite or recommendation is that parent on which you are presenting th
 <img width="1107" alt="Screenshot 2023-07-14 at 6 31 15 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/afc680cf-1c38-4b05-9e66-d7528221a2e3">
 
 Pass the [Binding](https://developer.apple.com/documentation/swiftui/binding) variable with default value false and make it true whenever you wish to show toast! 
+
+![First](https://github.com/indrajitv/ICToastMessage/assets/11582829/b92f7e29-c774-4172-8584-eec1eaecde9d)
+
