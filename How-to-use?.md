@@ -48,7 +48,7 @@ You can set the buttons and observe its actions.
 <br><br>
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 18 40 42](https://github.com/indrajitv/ICToastMessage/assets/11582829/7bb30043-0964-4fea-ba8e-f7b196f69d97)
 <br><br>
-There can be multiple buttons and you can set image as a button.
+There can be multiple buttons & you can set image as a button.
 <br><br>
 <img width="1069" alt="Screenshot 2023-07-14 at 7 27 16 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/4568c61c-d4c5-453f-a521-7429baabc685">
 <br><br>
