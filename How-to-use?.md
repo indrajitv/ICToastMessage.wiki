@@ -71,24 +71,24 @@ Type of animation you wish while presenting the toast.
 <br>
 If not nil then hides the toast after 'n' seconds. If nil then toast will need to get instruction to get hidden. Without instruction it will stay forever on screen.
 
-<br>
+<br><br>
 **hideOnButtonClick**
 <br>
 Should hide toast on click of button?
 
-<br>
+<br><br>
 **tapOnToHide**<br>
 Tap anywhere on toast to hide. default is false.
 
-<br>
+<br><br>
 **presentingAlignment**<br>
 Decides from which direction toast should appear.
 
-<br>
+<br><br>
 **initialInvisibleYOffset**<br>
 This is the original y offset of toast from where it animates toward decided visible place. Should give more space if the parent is smaller than the screen.
 
-<br>
+<br><br>
 **visibleYOffset**<br>
 Gives padding from the edge while toast is visible.
 
