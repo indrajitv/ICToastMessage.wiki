@@ -59,28 +59,32 @@ There can be multiple buttons & you can set image as a button.
 <br><br><br>
 You can configure the toast by changing the given parameters in config.
 
-` var body: some View {
-        VStack {
-            Button("Show") {
-                self.show = true
-            }
-        }
-        .padding()
-        .frame(maxWidth: .infinity, maxHeight: .infinity)
-        .setToastMessage(show: $show,
-                         text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
-                         buttons: [.withTitle(title: "Setting", onTap: didTapSettingButton)],
-                         config: .init(type: .type1,
-                                       autoHideTime: 3,
-                                       hideOnButtonClick: true,
-                                       tapOnToHide: true,
-                                       backgroundColor: .blue,
-                                       contentTextColor: .white,
-                                       buttonTextColor: .white,
-                                       textFont: .title2,
-                                       buttonFont: .title,
-                                       presentingAlignment: .bottom,
-                                       cornerRadius: 6,
-                                       initialInvisibleYOffset: 500,
-                                       visibleYOffset: 30))
-    }`
+![Screenshot 2023-07-14 at 7 57 27 PM](https://github.com/indrajitv/ICToastMessage/assets/11582829/abe9ca7d-a737-41e3-9e5b-52798841aae8)
+<br><br>
+**type**<br>
+Type of animation you wish while presenting the toast.
+
+<br><br>
+**autoHideTime**<br>
+If not nil then hides the toast after 'n' seconds. If nil then toast will need to get instruction to get hidden. Without instruction it will stay forever on screen.
+
+<br><br>
+**hideOnButtonClick**<br>
+Should hide toast on click of button?
+
+<br><br>
+**tapOnToHide**<br>
+Tap anywhere on toast to hide. default is false.
+
+<br><br>
+**presentingAlignment**<br>
+Decides from which direction toast should appear.
+
+<br><br>
+**initialInvisibleYOffset**<br>
+This is the original y offset of toast from where it animates toward decided visible place. Should give more space if the parent is smaller than the screen.
+
+<br><br>
+**visibleYOffset**<br>
+Gives padding from the edge while toast is visible.
+
