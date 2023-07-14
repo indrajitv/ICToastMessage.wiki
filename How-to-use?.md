@@ -29,6 +29,7 @@ _Default on is bottom - center._
 ![ ](https://github.com/indrajitv/ICToastMessage/assets/11582829/f5a12a45-20ff-4fb9-803f-2c13011b1f87)
 <br><br><br>
 Change presenting animation with config parameter.
+<br>Less the damping more the spring like animation.
 <br>
 <img width="995" alt="Screenshot 2023-07-14 at 7 19 23 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/2665c508-6cfe-4dfd-b166-3f7d139ccad6">
 <br>
