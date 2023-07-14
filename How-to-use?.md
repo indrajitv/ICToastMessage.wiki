@@ -55,3 +55,8 @@ There can be multiple buttons & you can set image as a button.
 
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 18 45 01](https://github.com/indrajitv/ICToastMessage/assets/11582829/abc70fbf-483a-4683-ada4-9b51723db4f5)
 
+
+ .setToastMessage(show: $show,
+                         text: "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+                         buttons: [.withTitle(title: "Setting", onTap: didTapSettingButton)],
+                         config: .init(type: <#T##ICToastMessage.AnimationType#>, autoHideTime: <#T##TimeInterval?#>, hideOnButtonClick: <#T##Bool#>, tapOnToHide: <#T##Bool#>, backgroundColor: <#T##Color#>, contentTextColor: <#T##Color#>, buttonTextColor: <#T##Color#>, textFont: <#T##Font#>, buttonFont: <#T##Font#>, presentingAlignment: <#T##Alignment#>, cornerRadius: <#T##CGFloat#>, initialInvisibleYOffset: <#T##CGFloat#>, visibleYOffset: <#T##CGFloat#>))
