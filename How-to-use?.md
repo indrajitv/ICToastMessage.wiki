@@ -53,4 +53,5 @@ There can be multiple buttons and you can set image as a button.
 <img width="1069" alt="Screenshot 2023-07-14 at 7 27 16 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/4568c61c-d4c5-453f-a521-7429baabc685">
 <br><br>
 
+![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 18 45 01](https://github.com/indrajitv/ICToastMessage/assets/11582829/abc70fbf-483a-4683-ada4-9b51723db4f5)
 
