@@ -66,7 +66,7 @@ You can configure the toast by changing the given parameters in config.
 <br>
 Type of animation you wish while presenting the toast.
 
-<br>
+<br><br>
 **autoHideTime**
 <br>
 If not nil then hides the toast after 'n' seconds. If nil then toast will need to get instruction to get hidden. Without instruction it will stay forever on screen.
