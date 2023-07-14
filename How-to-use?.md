@@ -61,15 +61,19 @@ You can configure the toast by changing the given parameters in config.
 
 ![Screenshot 2023-07-14 at 7 57 27 PM](https://github.com/indrajitv/ICToastMessage/assets/11582829/abe9ca7d-a737-41e3-9e5b-52798841aae8)
 <br>
-**type**<br>
+
+**type**
+<br>
 Type of animation you wish while presenting the toast.
 
 <br>
-**autoHideTime**<br>
+**autoHideTime**
+<br>
 If not nil then hides the toast after 'n' seconds. If nil then toast will need to get instruction to get hidden. Without instruction it will stay forever on screen.
 
 <br>
-**hideOnButtonClick**<br>
+**hideOnButtonClick**
+<br>
 Should hide toast on click of button?
 
 <br>
