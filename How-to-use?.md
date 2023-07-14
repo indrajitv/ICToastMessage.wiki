@@ -25,6 +25,8 @@ _Default on is bottom - center._
 <br>
 <br>
 <img width="1041" alt="Screenshot 2023-07-14 at 7 14 07 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/c80bbbaa-97bb-48da-bd30-f2de2d028355">
+<br>
+<br>
 
-
+![ ](https://github.com/indrajitv/ICToastMessage/assets/11582829/f5a12a45-20ff-4fb9-803f-2c13011b1f87)
 
