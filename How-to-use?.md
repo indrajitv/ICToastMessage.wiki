@@ -19,7 +19,7 @@ Pass the [Binding](https://developer.apple.com/documentation/swiftui/binding) va
 <br>
 
 You can change the direction from which toast is being presented to the screen:<br>
-It supports 6 direction, You can pass you configuration as a parameter.
+It supports 6 directions, You can pass you custom configuration as a parameter.
 <br>
 _Default on is bottom - center._
 <br>
@@ -42,13 +42,13 @@ Type 3 animation is hiding and showing opecity.
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 19 23 17](https://github.com/indrajitv/ICToastMessage/assets/11582829/7a4d864b-09c1-49be-a51e-d22dedf18fd6)
 <br><br><br><br>
 
-You can set the buttons and observe its actions.
+You can show buttons and observe its actions.
 <br><br>
 <img width="992" alt="Screenshot 2023-07-14 at 7 25 14 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/91b2d234-824a-458b-9645-dabd116a1565">
 <br><br>
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 18 40 42](https://github.com/indrajitv/ICToastMessage/assets/11582829/7bb30043-0964-4fea-ba8e-f7b196f69d97)
 <br><br>
-There can be multiple buttons & you can set image as a button.
+You can show multiple buttons & set image as a button.
 <br><br>
 <img width="1069" alt="Screenshot 2023-07-14 at 7 27 16 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/4568c61c-d4c5-453f-a521-7429baabc685">
 <br><br>
@@ -57,7 +57,7 @@ There can be multiple buttons & you can set image as a button.
 
 
 <br><br><br>
-You can configure the toast by changing the given parameters in config.
+You can configure the toast by passing parameters in config.
 
 ![Screenshot 2023-07-14 at 7 57 27 PM](https://github.com/indrajitv/ICToastMessage/assets/11582829/abe9ca7d-a737-41e3-9e5b-52798841aae8)
 <br>
