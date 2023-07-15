@@ -1,6 +1,6 @@
 Welcome to the ICToastMessage wiki!
 
-This utility written in **SwiftUI**.
+This utility written in **SwiftUI** and **Swift**.<br>
 To integrate in your project just import **ICToastMessage.swift** file, And that is it.
 In demo project you can find it under source (source/ICToastMessage.swift) folder.
 
