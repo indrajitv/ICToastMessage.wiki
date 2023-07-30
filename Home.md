@@ -35,7 +35,7 @@ Change presenting animation with config parameter.
 <br>
 ![Simulator Screen Recording - iPhone 14 Pro - 2023-07-14 at 18 34 29](https://github.com/indrajitv/ICToastMessage/assets/11582829/c374a8fc-6682-44cd-89d2-d079a6c116ab)
 <br><br>
-Type 3 animation is hiding and showing opecity.
+Type 3 animation is hiding and showing opacity.
 <br>
 <img width="1025" alt="Screenshot 2023-07-14 at 7 22 06 PM" src="https://github.com/indrajitv/ICToastMessage/assets/11582829/1c3dab33-9ada-4d9d-9fac-ccdb947402db">
 <br><br>
